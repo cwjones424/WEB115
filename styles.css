@@ -1,0 +1,193 @@
+body {
+ background-color:#fff1e5;
+}
+  
+ /*header CSS*/
+.header {
+  position: fixed;
+  left: 0;
+  top: 0;
+  width: 100%;
+  height: 110px;
+  background-color: #ffe7e7;
+  column-gap: 50px;
+  justify-content: space-between;
+  display: flex;
+  z-index: 1;
+}
+
+.header-heading {
+  color: white;
+  font-family: "Chewy", system-ui;
+  text-shadow:
+    -3px -3px 0 #845d3c,
+    3px -3px 0 #845d3c,
+    -3px 3px 0 #845d3c,
+    3px 3px 0 #845d3c;
+  font-size: 34px;
+  letter-spacing: 5px;
+  line-height: .5;
+  display: flex;
+}
+
+.header-heading:hover {
+  cursor: default;
+}
+
+/*header logo CSS*/
+.header-logo {
+  width: 120px;
+  height: 100%;
+  padding-top: 10px;
+}
+
+.header-logo img {
+  height: 100px;
+}
+
+/*header email CSS*/
+.quick-contact {
+  width:fit-content;
+  margin-right: 15px;
+  display: flex;
+  padding-bottom: 15px;
+}
+
+.quick-contact a {
+  color: #845d3c;
+  text-shadow: 2px 2px 0 white;
+  text-decoration: none;
+  font-family: "Chewy", system-ui;
+  font-size: 22px;
+  font-weight: 600;
+  letter-spacing: 4px;
+  margin-bottom: 10px;
+  margin-top: 75px;
+}
+
+.email-image {
+  margin: 10px;
+  margin-top: 70px;
+}
+
+.quick-contact img {
+  width: 40px;
+  height: 30px;
+}
+
+.quick-contact:hover {
+  cursor: pointer;
+  text-decoration: underline;
+  color: #845d3c;
+}
+
+/*sub-header CSS*/
+.subheader { 
+  height: 100px;
+  background-image: url("../img/tangingham.jpg");
+  background-size: cover;
+  background-position: center;
+  margin-top: 110px;
+  border-top: 6px solid #845d3c;
+
+  transition: 0.2s ease, 0.2s ease;
+}
+
+.subheader.collapsed {
+  height: 60px;
+}
+
+.subheader h2 {
+  color: #845d3c;
+  text-shadow: 2px 2px 0 white;
+  font-family: "Chewy", system-ui;
+  font-size: 48px;
+  letter-spacing: 2px;
+  padding-top: 0px;
+  padding-left:20px;
+
+  transition: 0.2s ease;
+}
+
+.subheader.collapsed h2 {
+  font-size: 24px;
+  align-self: top;
+  padding-top: 0px;
+}
+
+/*nav CSS*/
+nav {
+  background-color: #845d3c;
+  padding: 1px;
+  justify-items: center;
+}
+
+li {
+  display: inline;
+  margin-right: 100px;
+}
+
+a {
+  color: white;
+  text-decoration: none;
+  font-family: "Chewy", system-ui;
+  font-size: 20px;
+}
+
+a:hover {
+  text-decoration: underline;
+}
+
+/*Home polaroid images CSS*/
+
+#imagesTop {
+  display: flex;
+  justify-content: center;   /* centers the group */
+  gap: 120px;                /* large space between photos */
+  margin-top: 50px;
+  padding-bottom: 50px;
+  z-index:0;
+}
+
+.homeImg {
+  background: white;
+  padding: 12px 12px 40px 12px; /* thicker bottom like polaroids */
+  box-shadow: 0 8px 15px rgba(0,0,0,0.2);
+  width: 140px;                 /* small photo size */
+}
+
+.homeImg img {
+  width: 100%;
+  display: block;
+}
+
+.homeImg:nth-child(1) { transform: rotate(-5deg); }
+.homeImg:nth-child(2) { transform: rotate(3deg); }
+.homeImg:nth-child(3) { transform: rotate(-2deg); }
+.homeImg:nth-child(4) { transform: rotate(4deg); }
+
+/*Home content*/
+#pageContent{
+  background-color: white;
+  width: 100%;
+
+}
+#home-header {
+  color: #845d3c;
+  font-family: "Caveat Brush", cursive;
+  text-shadow: 4px 4px 0 white;
+  font-size: 50px;
+  letter-spacing: 10px;
+  text-align: center;
+  padding-top: 10px;
+}
+
+#home-paragraph {
+  font-family: "Nunito", sans-serif;
+  font-size: 20px;
+  justify-self: center;
+  text-align:center;
+  padding-bottom: 30px;
+  width: 70%;
+  line-height: 2;
+}
